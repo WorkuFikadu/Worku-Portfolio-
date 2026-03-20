@@ -1,0 +1,125 @@
+/* Premium Styling for GoldWorku Portfolio */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --primary-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --dark-bg: #0f172a;
+    --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    --transition-smooth: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #f8fafc;
+    overflow-x: hidden;
+}
+
+/* Glassmorphism Header */
+.navbar {
+    background: rgba(255, 255, 255, 0.6) !important;
+    backdrop-filter: blur(20px) !important;
+    border-bottom: 1px solid var(--glass-border) !important;
+    padding: 1rem 0;
+}
+
+.brand-text {
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em;
+}
+
+/* Hero Section Refinement */
+.hero {
+    position: relative;
+    padding: 180px 0 100px !important;
+    background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.1), transparent),
+                radial-gradient(circle at bottom left, rgba(236, 72, 153, 0.1), transparent);
+}
+
+.hero-title {
+    font-size: 4rem !important;
+    font-weight: 800 !important;
+    color: var(--dark-bg) !important;
+}
+
+.highlight {
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.btn-primary {
+    background: var(--primary-gradient) !important;
+    border: none !important;
+    padding: 14px 36px !important;
+    border-radius: 50px !important;
+    box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2) !important;
+    transition: var(--transition-smooth) !important;
+}
+
+.btn-primary:hover {
+    transform: translateY(-5px) scale(1.05) !important;
+    box-shadow: 0 15px 30px rgba(99, 102, 241, 0.4) !important;
+}
+
+/* Card Improvements */
+.skill-card, .project-card, .service-card {
+    background: white !important;
+    border-radius: 20px !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
+    box-shadow: var(--card-shadow) !important;
+    transition: var(--transition-smooth) !important;
+    overflow: hidden !important;
+}
+
+.skill-card:hover, .project-card:hover, .service-card:hover {
+    transform: translateY(-15px) !important;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12) !important;
+    border-color: #6366f1 !important;
+}
+
+/* Animation Utilities */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+.profile-img {
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70% !important;
+    animation: morph 8s ease-in-out infinite !important;
+    box-shadow: 0 20px 40px rgba(99, 102, 241, 0.2) !important;
+}
+
+@keyframes morph {
+    0% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+    50% { border-radius: 50% 50% 33% 67% / 55% 27% 73% 45%; }
+    100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+}
+
+/* Section Title Polish */
+.section-title {
+    font-size: 2.8rem !important;
+    font-weight: 700 !important;
+}
+
+.section-title:after {
+    width: 80px !important;
+    height: 6px !important;
+    background: var(--primary-gradient) !important;
+    bottom: -15px !important;
+}
+
+/* Floating Elements Glow */
+.floating-element {
+    background: white !important;
+    padding: 10px 20px !important;
+    border-radius: 50px !important;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05) !important;
+    font-weight: 600 !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
